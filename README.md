@@ -29,8 +29,10 @@ O projeto é dividido em quatro microsserviços, cada um com uma responsabilidad
 
 ## Estrutura do projeto
 
+O projeto está organizado em quatro microsserviços backend e uma aplicação frontend, responsável pela interface de interação com o usuário.
+
 ```text
-microservices-project/
+MicroservicesProject/
 │
 ├── cloudgateway/
 │   └── src/main/
@@ -78,3 +80,19 @@ microservices-project/
 │       │   └── service/
 │       │       └── StudentService.java
 │       └── resources/
+│           └── application.properties
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── .gitignore
+│   ├── README.md
+│   ├── babel.config.js
+│   ├── jsconfig.json
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── server.js
+│   └── vue.config.js
+│
+├── index.html
+└── README.md
